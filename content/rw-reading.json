@@ -1,0 +1,1866 @@
+[
+ {
+  "id": "main-01",
+  "skill": "main",
+  "pre": "Tardigrades, animals less than a millimeter long, can survive being dried out for years. When water returns, they rehydrate and start moving again within hours. Researchers have found that a protein unique to tardigrades forms a glassy gel inside their cells, protecting delicate structures until the animals are wet again.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "A special protein helps tardigrades survive long periods without water.",
+   "Tardigrades are the toughest animals on Earth.",
+   "Tardigrades need water to grow beyond a millimeter long.",
+   "Researchers can now dry out and revive many kinds of animals."
+  ],
+  "x": "The text explains how a protein protects dried-out tardigrades. 'Toughest on Earth' is too extreme; the others aren't stated.",
+  "tier": 1
+ },
+ {
+  "id": "main-02",
+  "skill": "main",
+  "pre": "For decades, many chefs believed that searing meat 'sealed in' its juices. Food scientists tested this by weighing seared and unseared steaks after cooking. The seared steaks lost just as much moisture, or more. Searing adds flavor through browning, but it does not lock in juice.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "Searing adds flavor but doesn't keep meat juicier, despite a common belief.",
+   "Seared steaks are less flavorful than unseared steaks.",
+   "Chefs who sear meat are poorly trained.",
+   "Weighing steak is the best way to judge its flavor."
+  ],
+  "x": "Tests disproved the 'seals in juice' belief, yet searing adds flavor. Choice 2 reverses the flavor point.",
+  "tier": 1
+ },
+ {
+  "id": "main-03",
+  "skill": "main",
+  "pre": "Marisol had walked past the old bakery every morning for ten years without stopping. Today, the smell of cardamom bread drifted out the door, and she found herself at the counter, coins in hand, remembering her grandmother's kitchen before she had even decided to go in.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "A familiar smell pulls Marisol into a memory and an unplanned stop.",
+   "Marisol regrets never learning to bake with her grandmother.",
+   "Marisol's grandmother once owned the old bakery.",
+   "Marisol stops at the bakery every morning on her way to work."
+  ],
+  "x": "The smell triggers a memory and she enters 'before she had even decided.' She usually walks past, so choice 4 is wrong.",
+  "tier": 1
+ },
+ {
+  "id": "main-04",
+  "skill": "main",
+  "pre": "Ancient Roman concrete has lasted about two thousand years. A 2023 study found small white lumps of lime scattered through it. When cracks form and water seeps in, the lime dissolves and then hardens again, filling the cracks. In effect, the concrete repairs itself.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "Lime lumps let Roman concrete heal its cracks, helping explain why it lasts.",
+   "Romans deliberately added lime lumps to make their concrete self-healing.",
+   "Roman concrete is weaker than modern concrete.",
+   "Modern builders have begun copying the Roman concrete recipe."
+  ],
+  "x": "The text explains how the lime fills cracks. It never says Romans did this on purpose, so choice 2 is unsupported.",
+  "tier": 1
+ },
+ {
+  "id": "main-05",
+  "skill": "main",
+  "pre": "Economists studying a city's free public Wi-Fi expected it to be used mostly by tourists. Instead, records showed that most users were longtime residents of neighborhoods with few home internet subscriptions. The researchers concluded that the program was mainly serving as basic internet access for locals.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "The free Wi-Fi mostly served residents lacking home internet, not tourists as expected.",
+   "Tourists avoided the free Wi-Fi because it was too slow.",
+   "Most of the city's residents have no internet at home.",
+   "The city should end its free Wi-Fi program."
+  ],
+  "x": "Users were mostly locals in low-subscription areas. Choice 3 is too broad: only some neighborhoods are described.",
+  "tier": 1
+ },
+ {
+  "id": "main-06",
+  "skill": "main",
+  "pre": "Most pop songs run about three minutes, a length often traced to early records. A 10-inch disc spinning at 78 rpm held only about three minutes of sound per side, so songwriters kept songs short to fit. The habit outlasted the technology that created it.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "The typical pop song length likely comes from the limits of early records.",
+   "Listeners prefer short songs because they have short attention spans.",
+   "Modern records can still hold only three minutes of music per side.",
+   "Songwriters of the 78 rpm era mostly wrote long songs."
+  ],
+  "x": "Song length is traced to 78 rpm discs. Choice 3 contradicts 'outlasted the technology'; listener taste is never mentioned.",
+  "tier": 1
+ },
+ {
+  "id": "main-07",
+  "skill": "main",
+  "pre": "Saturn's rings look permanent, but they are slowly disappearing. Bits of ice are pulled down into the planet by its gravity and magnetic field, a process called 'ring rain.' Some scientists estimate that the rings could be largely gone in a few hundred million years.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "Saturn's rings are gradually being lost as their ice falls into the planet.",
+   "Saturn's rings will vanish within the next few years.",
+   "Saturn's magnetic field is what created its rings.",
+   "Ring rain happens on every planet that has rings."
+  ],
+  "x": "The text describes the rings slowly draining away. 'A few years' contradicts 'a few hundred million years.'",
+  "tier": 1
+ },
+ {
+  "id": "main-08",
+  "skill": "main",
+  "pre": "Before standard time zones, each American town set its clocks by the local sun, so noon in Chicago came several minutes before noon in St. Louis. Railroads, struggling to print clear schedules, pushed for a shared system, and in 1883 they adopted standard time zones.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "Railroads drove the switch from local sun time to standard time zones.",
+   "Before 1883, American towns had no way to tell time.",
+   "Chicago and St. Louis were the first cities to use time zones.",
+   "Standard time zones made train travel faster."
+  ],
+  "x": "Railroads' schedule problems led to time zones. Towns did tell time (by the sun), so choice 2 is wrong.",
+  "tier": 1
+ },
+ {
+  "id": "main-09",
+  "skill": "main",
+  "pre": "In a study, researchers wearing a certain mask trapped and released several wild crows. For years afterward, crows scolded anyone wearing that mask, including young crows that had never been trapped. The researchers concluded that the birds had learned about the danger from other crows.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "Crows can remember a threatening face and pass that knowledge to other crows.",
+   "Crows dislike all people who wear masks.",
+   "Being trapped makes crows less intelligent.",
+   "Crows recognize only faces they see every day."
+  ],
+  "x": "Untrapped crows scolded that mask too. Choice 2 is too broad: only one specific mask is mentioned.",
+  "tier": 1
+ },
+ {
+  "id": "main-10",
+  "skill": "main",
+  "pre": "When photography spread in the 1800s, some critics predicted that painting would become obsolete. Instead, many painters stopped trying to copy reality exactly. They began exploring color, light and emotion, helping give rise to new movements such as Impressionism.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "Photography pushed many painters away from exact realism toward new styles.",
+   "Photography caused painting to lose its popularity.",
+   "The Impressionists were the first painters to use photographs.",
+   "Critics in the 1800s preferred photography to painting."
+  ],
+  "x": "Painters responded to photography by exploring new styles. Choice 2 matches the critics' prediction, which the text rejects.",
+  "tier": 1
+ },
+ {
+  "id": "main-11",
+  "skill": "main",
+  "pre": "When a grocery store displayed 24 jam flavors, more shoppers stopped to taste samples than when it displayed only 6. But shoppers who saw 6 flavors were far more likely to actually buy a jar. Too many options, the researchers argued, can make deciding harder.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "A bigger selection drew more attention but led to fewer purchases.",
+   "Shoppers prefer stores that sell fewer products overall.",
+   "Tasting samples makes shoppers more likely to buy jam.",
+   "Six is the ideal number of options for any product."
+  ],
+  "x": "24 flavors drew samplers; 6 flavors led to more buying. Choice 4 is too extreme ('any product').",
+  "tier": 1
+ },
+ {
+  "id": "main-12",
+  "skill": "main",
+  "pre": "The bombardier beetle defends itself by mixing two chemicals in a special chamber in its abdomen. The reaction heats the mixture to nearly boiling, and the beetle sprays it at attackers in rapid pulses, aiming in almost any direction.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "The bombardier beetle defends itself with a hot chemical spray.",
+   "The bombardier beetle stores boiling liquid in its abdomen.",
+   "Most beetles defend themselves with chemicals.",
+   "The bombardier beetle can spray only behind itself."
+  ],
+  "x": "The beetle mixes chemicals to make a hot defensive spray. It doesn't store boiling liquid; it heats it by mixing.",
+  "tier": 1
+ },
+ {
+  "id": "main-13",
+  "skill": "main",
+  "pre": "Every summer the Okafor brothers built a raft, and every summer it sank. This year, Emeka spent weeks testing knots and sketching designs while Chidi laughed at him. When the raft finally floated past the dock, Chidi was the first to ask if he could steer.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "Emeka's careful work yields a raft that floats, winning over his doubting brother.",
+   "Chidi designs the first raft that the brothers manage to float.",
+   "The brothers dislike spending their summers together.",
+   "Emeka gives up on building rafts after years of failure."
+  ],
+  "x": "Emeka tested and sketched; Chidi mocked, then wanted to steer. Chidi didn't design it, so choice 2 is wrong.",
+  "tier": 1
+ },
+ {
+  "id": "main-14",
+  "skill": "main",
+  "pre": "Engineers designing the Mars helicopter Ingenuity faced a problem: the air on Mars is only about one percent as dense as Earth's. To get enough lift, they made the craft extremely light and spun its blades at about 2,400 rotations per minute, several times faster than a typical helicopter's.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "Ingenuity was built light, with fast-spinning blades, to fly in Mars's thin air.",
+   "Ingenuity was the fastest aircraft ever built.",
+   "The air on Mars turned out to be denser than engineers expected.",
+   "Ingenuity's blades were longer than those of any helicopter."
+  ],
+  "x": "Thin air required a light craft and fast blades. 'Fastest aircraft ever' is too extreme; blade length isn't mentioned.",
+  "tier": 1
+ },
+ {
+  "id": "main-15",
+  "skill": "main",
+  "pre": "A study of hospital nurses found that teams who held short daily meetings to discuss patients made fewer medication errors than teams who did not. The meetings lasted only about ten minutes, but nurses said they often caught misunderstandings before those mistakes reached patients.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "Brief daily team meetings were linked to fewer medication errors.",
+   "Longer meetings would reduce nurses' errors even more.",
+   "Nurses make more medication errors than doctors do.",
+   "Most medication errors are caused by misunderstandings."
+  ],
+  "x": "Teams with short meetings made fewer errors. Longer meetings and doctors are never discussed.",
+  "tier": 1
+ },
+ {
+  "id": "main-16",
+  "skill": "main",
+  "pre": "Chili peppers contain capsaicin, which triggers the same pain receptors that detect heat. Birds lack receptors that respond to capsaicin, so they eat peppers without discomfort. Because birds scatter the seeds widely, some biologists think capsaicin evolved to deter mammals while leaving birds free to spread seeds.",
+  "q": "Which choice best states the main idea of the text?",
+  "c": [
+   "Capsaicin may keep mammals away from peppers while letting birds spread the seeds.",
+   "Birds prefer spicy peppers over all other fruits.",
+   "Capsaicin actually raises the temperature inside a mammal's mouth.",
+   "Mammals spread chili seeds more widely than birds do."
+  ],
+  "x": "The text links capsaicin to deterring mammals, not birds. It says capsaicin triggers heat receptors, not that it adds heat.",
+  "tier": 1
+ },
+ {
+  "id": "main-17",
+  "skill": "main",
+  "pre": "Monarch butterflies migrate up to 3,000 miles to Mexico each fall, yet no single butterfly makes the round trip. Researchers found that monarchs navigate using the sun's position, corrected by an internal clock in their antennae that keeps track of the time of day.",
+  "q": "According to the text, how do monarch butterflies find their way?",
+  "c": [
+   "They use the sun's position, adjusted by a clock in their antennae.",
+   "They follow older butterflies that have made the trip before.",
+   "They sense Earth's magnetic field through their wings.",
+   "They memorize landmarks along the migration route."
+  ],
+  "x": "The text names the sun plus an antenna clock. No butterfly makes the round trip, so none could lead the way.",
+  "tier": 1
+ },
+ {
+  "id": "main-18",
+  "skill": "main",
+  "pre": "In 1928, Alexander Fleming returned from a vacation to find mold growing in one of his dishes of bacteria. In a ring around the mold, the bacteria had died. Instead of throwing the dish away, Fleming studied the mold, leading to the discovery of penicillin.",
+  "q": "According to the text, what did Fleming notice in the dish?",
+  "c": [
+   "Bacteria close to the mold had died.",
+   "Mold had spread to every dish in his lab.",
+   "The bacteria were feeding on the mold.",
+   "The bacteria had grown thickest near the mold."
+  ],
+  "x": "'In a ring around the mold, the bacteria had died.' Choice 4 reverses this.",
+  "tier": 1
+ },
+ {
+  "id": "main-19",
+  "skill": "main",
+  "pre": "Some cities now paint crosswalks in bright, unusual patterns. A study in one city found that drivers slowed down more at patterned crosswalks than at plain white ones, likely because the unusual designs caught drivers' attention.",
+  "q": "According to the text, why did drivers likely slow down more at patterned crosswalks?",
+  "c": [
+   "The unusual designs drew their attention.",
+   "The patterns made the road surface rougher.",
+   "Police watched the patterned crosswalks more closely.",
+   "Plain crosswalks are harder to see at night."
+  ],
+  "x": "The text says the designs 'caught drivers' attention.' Road texture, police and night aren't mentioned.",
+  "tier": 1
+ },
+ {
+  "id": "main-20",
+  "skill": "main",
+  "pre": "Sea otters often wrap themselves in strands of kelp while they sleep on the water's surface. Because the kelp is anchored to the seafloor, it keeps the resting otters from drifting away from their feeding grounds.",
+  "q": "According to the text, why do sea otters wrap themselves in kelp?",
+  "c": [
+   "To avoid drifting away while they sleep",
+   "To stay warm in cold ocean water",
+   "To hide from predators while resting",
+   "To store food to eat after waking"
+  ],
+  "x": "Anchored kelp keeps them from drifting. Warmth and hiding sound plausible but are never mentioned.",
+  "tier": 1
+ },
+ {
+  "id": "main-21",
+  "skill": "main",
+  "pre": "Video game designer Shigeru Miyamoto has said that exploring the hills, caves and forests near his childhood home in Japan inspired The Legend of Zelda. He wanted players to feel the same thrill of discovery he felt when he once stumbled onto a hidden lake.",
+  "q": "According to the text, what inspired The Legend of Zelda?",
+  "c": [
+   "Miyamoto's childhood explorations near his home",
+   "Old Japanese myths about hidden lakes",
+   "Earlier adventure games Miyamoto had played",
+   "A hiking trip Miyamoto took as an adult"
+  ],
+  "x": "He said exploring near his 'childhood home' inspired it. Myths, other games and adult trips aren't mentioned.",
+  "tier": 1
+ },
+ {
+  "id": "main-22",
+  "skill": "main",
+  "pre": "Honeybees cool their hive on hot days. Some workers collect water and spread it in thin films over the honeycomb, while others fan their wings to move air across it. As the water evaporates, it carries heat away from the hive.",
+  "q": "According to the text, how does the water help cool the hive?",
+  "c": [
+   "It carries heat away as it evaporates.",
+   "Bees drink it to lower their body temperature.",
+   "It blocks sunlight from reaching the honeycomb.",
+   "It hardens the wax so it won't melt."
+  ],
+  "x": "'As the water evaporates, it carries heat away.' Drinking and shading are never mentioned.",
+  "tier": 1
+ },
+ {
+  "id": "infer-01",
+  "skill": "infer",
+  "pre": "Botanists noticed that a rare orchid grows only where a certain fungus lives in the soil. The orchid's seeds are tiny and contain almost no stored food, and the fungus supplies sugars to the young seedlings. Therefore, efforts to plant the orchid in new areas will likely fail unless ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "the fungus is present in the soil there as well.",
+   "the seeds used are larger than usual.",
+   "the orchids are planted close to one another.",
+   "the soil is first cleared of all fungi."
+  ],
+  "x": "Seedlings depend on the fungus for food, so it must be there. Clearing all fungi would remove it.",
+  "tier": 1
+ },
+ {
+  "id": "infer-02",
+  "skill": "infer",
+  "pre": "Archaeologists found Roman coins at a first-century site in southern India. Rome is thousands of miles from southern India, and analysis showed the coins had been minted in Rome rather than copied locally. The coins therefore suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "goods or people moved between the Roman world and southern India.",
+   "Rome ruled parts of southern India in the first century.",
+   "Roman coins were southern India's main currency.",
+   "Roman soldiers built the site where the coins were found."
+  ],
+  "x": "Coins minted in Rome reached India, so something traveled between them. Rule or main currency goes too far.",
+  "tier": 1
+ },
+ {
+  "id": "infer-03",
+  "skill": "infer",
+  "pre": "In a taste test, people rated the same inexpensive wine higher when told it cost $90 than when told it cost $10. Brain scans also showed more activity in pleasure-related areas when people believed the wine was expensive. This suggests that a drink's perceived price ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "can change how much people actually enjoy it.",
+   "has no effect on how people experience it.",
+   "matters only to experienced wine drinkers.",
+   "is a reliable sign of the drink's true quality."
+  ],
+  "x": "Same wine, higher price, more enjoyment. It was the same cheap wine, so price didn't signal true quality.",
+  "tier": 1
+ },
+ {
+  "id": "infer-04",
+  "skill": "infer",
+  "pre": "Glass frogs have see-through skin. While they sleep, the frogs pull most of their red blood cells into their liver, which is covered by a reflective layer. With the red cells hidden, the frogs become even more transparent, which likely makes them ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "harder for predators to spot while they rest.",
+   "slower to wake up when danger approaches.",
+   "more active at night than during the day.",
+   "colder than frogs with darker skin."
+  ],
+  "x": "More transparent means harder to see while sleeping. Waking speed and activity times aren't discussed.",
+  "tier": 1
+ },
+ {
+  "id": "infer-05",
+  "skill": "infer",
+  "pre": "A town replaced a four-way stop with a roundabout. In the five years before the change, the intersection averaged twelve crashes a year; in the five years after, it averaged four. Traffic levels and weather were similar in both periods, so the drop in crashes was most likely due to ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "the switch to a roundabout.",
+   "fewer cars using the intersection.",
+   "milder weather in later years.",
+   "the age of the drivers involved."
+  ],
+  "x": "Traffic and weather were ruled out as similar, leaving the roundabout. Driver age is never mentioned.",
+  "tier": 1
+ },
+ {
+  "id": "infer-06",
+  "skill": "infer",
+  "pre": "A poet wrote her early books in formal rhymed verse. After she moved to the city, she dropped rhyme entirely, and critics noticed that her lines began to echo the rhythms of conversations overheard on buses and street corners. Her later work therefore suggests that ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "city speech shaped the sound of her later poems.",
+   "she came to dislike her early rhymed poems.",
+   "critics preferred her earlier, rhymed work.",
+   "her later poems were all about public transportation."
+  ],
+  "x": "Her lines echo overheard city talk. Her feelings about old work and critics' preferences aren't stated.",
+  "tier": 1
+ },
+ {
+  "id": "infer-07",
+  "skill": "infer",
+  "pre": "No single worker of a certain ant species can move a seed larger than its own head. Yet colonies of this species regularly move seeds several times that size, and researchers watching them never saw a seed broken into smaller pieces. The ants must therefore ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "work together to move the larger seeds.",
+   "break large seeds apart before moving them.",
+   "grow larger when food becomes scarce.",
+   "leave behind any seed one ant can't move."
+  ],
+  "x": "One ant can't, seeds aren't broken, yet they move: teamwork. Choice 2 contradicts the observations.",
+  "tier": 1
+ },
+ {
+  "id": "infer-08",
+  "skill": "infer",
+  "pre": "Fossil pollen from a lake bed shows that oak trees were common in a northern region 8,000 years ago. Oaks cannot survive where winters are extremely harsh, and today the region's winters are too severe for oaks. It follows that the region's winters 8,000 years ago were ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "milder than they are today.",
+   "harsher than they are today.",
+   "exactly like winters there today.",
+   "too cold for any trees to grow."
+  ],
+  "x": "Oaks grew then but can't now, so winters were milder then. Choice 2 reverses the logic.",
+  "tier": 1
+ },
+ {
+  "id": "infer-09",
+  "skill": "infer",
+  "pre": "In a chess club's rating system, a player's rating can go up only by winning games. Last season, Dana played only opponents rated higher than she was, and by the end of the season her rating had gone up. So Dana must have ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "beaten at least one higher-rated opponent.",
+   "won every game she played last season.",
+   "lost to several lower-rated opponents.",
+   "become the top-rated player in the club."
+  ],
+  "x": "Her rating rose, so she won at least once, and all her opponents were higher-rated. 'Every game' is too extreme.",
+  "tier": 1
+ },
+ {
+  "id": "infer-10",
+  "skill": "infer",
+  "pre": "A 1790s diary describes a 'great glowing light in the northern sky' on a night when no comet was recorded. Auroras, which glow in the northern sky, were frequent that decade, and the diarist lived far to the north. The writer most likely saw ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "an aurora.",
+   "a comet that no one else recorded.",
+   "a large fire in a distant town.",
+   "a bright planet rising after sunset."
+  ],
+  "x": "Northern glow, frequent auroras, far-north diarist all point to an aurora. No comet was recorded that night.",
+  "tier": 1
+ },
+ {
+  "id": "infer-11",
+  "skill": "infer",
+  "pre": "Spider silk is stronger than steel by weight, but spiders are hard to farm because they eat one another when kept together. Scientists inserted spider silk genes into silkworms, which can be raised in large numbers, and the worms spun fibers containing spider silk proteins. This approach could let manufacturers ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "produce spider-like silk without farming spiders.",
+   "keep large groups of spiders together safely.",
+   "make silk far stronger than spider silk.",
+   "stop raising silkworms altogether."
+  ],
+  "x": "Silkworms make the spider silk proteins, so spiders aren't needed. Nothing suggests silk stronger than spider silk.",
+  "tier": 1
+ },
+ {
+  "id": "infer-12",
+  "skill": "infer",
+  "pre": "Toddlers watched an adult open a tricky box. In one group, the adult succeeded only after many tries; in the other, she succeeded right away. Afterward, toddlers in the first group worked longer on their own hard puzzle. This suggests that toddlers ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "can learn persistence by watching adults keep trying.",
+   "prefer adults who succeed on the first try.",
+   "cannot solve hard puzzles without adult help.",
+   "learn best when puzzles are easy to solve."
+  ],
+  "x": "Only the 'many tries' group persisted longer. The toddlers' preferences were never measured.",
+  "tier": 1
+ },
+ {
+  "id": "infer-13",
+  "skill": "infer",
+  "pre": "Many deep-sea anglerfish live far below the depth that sunlight reaches. Yet many of them have large, sensitive eyes. Researchers note that numerous deep-sea animals, including the anglerfish's prey, produce their own light. The anglerfish's eyes are therefore probably useful for ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "detecting light made by other animals.",
+   "seeing sunlight near the ocean's surface.",
+   "sensing changes in water pressure.",
+   "showing off bright colors to mates."
+  ],
+  "x": "No sunlight reaches them, but prey glow, so eyes likely detect that light. Sunlight can't be what they see.",
+  "tier": 1
+ },
+ {
+  "id": "infer-14",
+  "skill": "infer",
+  "pre": "A bakery's records show that on rainy days it sells more soup and fewer iced drinks than on sunny days. The forecast for next Tuesday calls for heavy rain all day. If the pattern holds, the bakery would be wise to ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "make extra soup for Tuesday.",
+   "stock extra iced drinks for Tuesday.",
+   "close early on Tuesday afternoon.",
+   "stop selling iced drinks for good."
+  ],
+  "x": "Rain means more soup sales. Choice 2 reverses the pattern; 'stop for good' goes far beyond one rainy day.",
+  "tier": 1
+ },
+ {
+  "id": "infer-15",
+  "skill": "infer",
+  "pre": "The Voyager 1 probe, launched in 1977, is now so far from Earth that its radio signals, traveling at the speed of light, take more than 22 hours to arrive. So when engineers send Voyager 1 a command, they must wait ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "more than 44 hours to receive any response.",
+   "about 22 minutes to receive a response.",
+   "less than one day to receive a response.",
+   "until the probe returns to Earth."
+  ],
+  "x": "The command takes 22+ hours out and the reply 22+ hours back: over 44 hours. 'Less than one day' ignores the return trip.",
+  "tier": 1
+ },
+ {
+  "id": "infer-16",
+  "skill": "infer",
+  "pre": "Some Pacific Islanders crossed open ocean without instruments by reading ocean swells. Swells change direction when they bounce off land, even land far beyond the horizon, and skilled navigators could feel these changes in the motion of their canoes. A skilled navigator could therefore ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "sense an island before it came into view.",
+   "predict storms several days in advance.",
+   "sail without needing any wind.",
+   "measure the depth of the ocean."
+  ],
+  "x": "Swells bend off land beyond the horizon, so navigators could detect unseen islands. Storms aren't discussed.",
+  "tier": 1
+ },
+ {
+  "id": "infer-17",
+  "skill": "infer",
+  "pre": "A sports analyst found that basketball teams that shoot more three-pointers win more often only if they make at least 35 percent of them. Below that rate, shooting more three-pointers is linked to losing. A team that makes just 28 percent of its three-pointers would therefore likely ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "benefit from taking fewer three-point shots.",
+   "win more by taking more three-point shots.",
+   "already win most of the games it plays.",
+   "raise its shooting percentage by shooting more."
+  ],
+  "x": "Below 35%, more threes go with losing, so fewer would likely help. Choice 2 applies only above 35%.",
+  "tier": 1
+ },
+ {
+  "id": "infer-18",
+  "skill": "infer",
+  "pre": "Medieval scribes sometimes reused parchment by scraping off old text and writing over it. Faint traces of the original writing often remain. Using special imaging, scholars have recovered ancient works from such pages that exist in no other copy. Some ancient texts, then, survive today only because ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "traces of them remained under later writing.",
+   "scribes copied them carefully onto new pages.",
+   "scraping made the parchment last longer.",
+   "modern scholars rewrote them from memory."
+  ],
+  "x": "These works exist in no other copy and were recovered from faint traces. Careful copying would mean other copies.",
+  "tier": 1
+ },
+ {
+  "id": "infer-19",
+  "skill": "infer",
+  "pre": "In the story, Mr. Hale insists he has no interest in the town's yearly pie contest. Yet each year he is seen buying cherries the week before, and each year the judges find an unsigned cherry pie among the entries. The narrator implies that Mr. Hale ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "secretly enters the contest.",
+   "judges the contest each year.",
+   "sells cherries to the other bakers.",
+   "dislikes the taste of cherry pie."
+  ],
+  "x": "Cherries bought each year plus an unsigned cherry pie each year suggests his hidden entry.",
+  "tier": 1
+ },
+ {
+  "id": "infer-20",
+  "skill": "infer",
+  "pre": "Ice in Antarctica builds up in yearly layers, and each layer traps tiny bubbles of air from the time its snow fell, so deeper layers hold older air. If a layer buried 3,000 meters down holds air with less carbon dioxide than today's air, then ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "the air once held less carbon dioxide than it does now.",
+   "carbon dioxide levels have never changed.",
+   "Antarctica produces less carbon dioxide than other places.",
+   "deeper ice always holds more carbon dioxide."
+  ],
+  "x": "Old trapped air with less CO2 shows past air had less. That's a change, so choice 2 is wrong.",
+  "tier": 1
+ },
+ {
+  "id": "infer-21",
+  "skill": "infer",
+  "pre": "For several years, a city library has lent tools such as drills and ladders. Its records show that in every one of those years, tools were borrowed most often in spring, usually by people who also checked out home-repair books. The library could reasonably expect that ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "tool borrowing will peak again next spring.",
+   "home-repair books will soon stop being borrowed.",
+   "most borrowers already own the tools they need.",
+   "tools will be borrowed most often in winter."
+  ],
+  "x": "Spring was the peak every year, so expect it again. Winter reverses the pattern.",
+  "tier": 1
+ },
+ {
+  "id": "infer-22",
+  "skill": "infer",
+  "pre": "Dolphins sleep with one half of the brain at a time while the other half stays alert. Unlike humans, dolphins do not breathe automatically; they must consciously choose to take each breath. Sleeping this way therefore allows dolphins to ___",
+  "q": "Which choice most logically completes the text?",
+  "c": [
+   "keep breathing while they rest.",
+   "breathe without having to think about it.",
+   "go their whole lives without sleeping.",
+   "dream more often than humans do."
+  ],
+  "x": "An alert half can keep choosing to breathe. Choice 2 contradicts 'must consciously choose'; they do sleep.",
+  "tier": 1
+ },
+ {
+  "id": "evid-01",
+  "skill": "evid",
+  "pre": "Zebras' stripes have puzzled scientists for over a century. One team of biologists has hypothesized that the stripes help zebras avoid bites from horseflies, which can spread disease, by making it harder for the flies to land.",
+  "q": "Which finding, if true, would most directly support the hypothesis?",
+  "c": [
+   "Horseflies landed far less often on striped coats than on solid-colored ones.",
+   "Zebras with wider stripes tend to live in hotter regions.",
+   "Horseflies are common in many parts of Africa.",
+   "Young zebras have brownish rather than black stripes."
+  ],
+  "x": "Fewer landings on stripes directly supports the fly idea. Heat and young zebras' coloring don't involve flies.",
+  "tier": 1
+ },
+ {
+  "id": "evid-02",
+  "skill": "evid",
+  "pre": "A psychologist claims that listening to songs with lyrics hurts performance on reading tasks, because the brain must handle two streams of language at once. Music without words, she argues, causes far less interference.",
+  "q": "Which finding, if true, would most directly support the psychologist's claim?",
+  "c": [
+   "Students reading with lyrical music scored lower than those hearing instrumentals.",
+   "Students enjoyed music with lyrics more than instrumental music.",
+   "Instrumental music helped students fall asleep faster.",
+   "Students read faster in the morning than at night."
+  ],
+  "x": "Lower scores with lyrics vs. instrumentals matches the claim. Enjoyment and sleep don't test reading.",
+  "tier": 1
+ },
+ {
+  "id": "evid-03",
+  "skill": "evid",
+  "pre": "A historian argues that a medieval town's thick outer wall was built mainly to defend the town against invading armies. She points to the wall's height and the narrow slits along its top, which could have been used by archers.",
+  "q": "Which finding, if true, would most directly weaken the historian's argument?",
+  "c": [
+   "Records show the wall was built in peacetime and its gates were used mainly to tax trade.",
+   "The wall is taller and thicker than the walls of nearby towns.",
+   "Many medieval towns in the region had walls.",
+   "Parts of the wall were repaired in the 1800s."
+  ],
+  "x": "Peacetime building and tax-collecting gates point to a non-military purpose. A thicker wall would, if anything, support her.",
+  "tier": 1
+ },
+ {
+  "id": "evid-04",
+  "skill": "evid",
+  "pre": "After wolves were reintroduced to Yellowstone National Park, willows along some streams began to recover. Ecologists hypothesize that the wolves caused this change: elk, which eat willows, began avoiding streamside areas where wolves could easily attack them.",
+  "q": "Which finding, if true, would most directly support the ecologists' hypothesis?",
+  "c": [
+   "After wolves returned, elk spent less time near streams, and willows there grew taller.",
+   "Elk numbers in Yellowstone vary from year to year.",
+   "Willows grow faster in wet years than in dry years.",
+   "Wolves in Yellowstone hunt mostly in winter."
+  ],
+  "x": "It links wolves to elk avoiding streams and willows recovering. The others don't connect wolves, elk and willows.",
+  "tier": 1
+ },
+ {
+  "id": "evid-05",
+  "skill": "evid",
+  "pre": "A sociologist claims that people who move to a new city form friendships mainly through repeated, unplanned encounters, such as regularly seeing the same faces at a gym or a bus stop, rather than through planned social events.",
+  "q": "Which finding, if true, would most directly support the sociologist's claim?",
+  "c": [
+   "Newcomers' closest friends were usually people they kept running into by chance.",
+   "Most newcomers said making friends was harder than they expected.",
+   "Gyms in big cities have more members than gyms in small towns.",
+   "People who move often report fewer close friends."
+  ],
+  "x": "Friends met through chance repeat encounters fits the claim. Difficulty making friends says nothing about how.",
+  "tier": 1
+ },
+ {
+  "id": "evid-06",
+  "skill": "evid",
+  "pre": "A study found that adults who eat breakfast weigh less, on average, than adults who skip it. A health writer concluded from this study that eating breakfast causes people to lose weight.",
+  "q": "Which finding, if true, would most directly weaken the writer's conclusion?",
+  "c": [
+   "When people were assigned to eat or skip breakfast, both groups' weight changed equally.",
+   "Breakfast eaters said they felt less hungry at lunchtime.",
+   "Many popular breakfast foods are high in sugar.",
+   "The study included adults from several countries."
+  ],
+  "x": "If assigning breakfast changes nothing, breakfast isn't causing weight loss. Less hunger would, if anything, support it.",
+  "tier": 1
+ },
+ {
+  "id": "evid-07",
+  "skill": "evid",
+  "pre": "In a short story, the narrator describes his grandfather as a man who distrusted modern conveniences and preferred the old ways of doing things, even when the new ways were easier.",
+  "q": "Which quotation from the story most effectively illustrates the narrator's description?",
+  "c": [
+   "'He refused the electric lamp we bought him and lit his oil lamp every evening.'",
+   "'He walked down to the harbor each morning before the sun came up.'",
+   "'He told long stories about storms that nearly sank his boat.'",
+   "'His laugh filled the kitchen whenever my sister came to visit.'"
+  ],
+  "x": "Rejecting an electric lamp for an oil one shows distrust of conveniences. The others show habits or warmth.",
+  "tier": 1
+ },
+ {
+  "id": "evid-08",
+  "skill": "evid",
+  "pre": "A distant star dims irregularly, sometimes losing a large share of its brightness for days. Some astronomers hypothesize that the dimming happens because clouds of dust pass in front of the star, not because the star itself is changing.",
+  "q": "Which finding, if true, would most directly support the hypothesis?",
+  "c": [
+   "Telescopes detected dust clouds orbiting the star that line up with each dimming.",
+   "The star is several times larger than the Sun.",
+   "Many stars change in brightness over time.",
+   "The dimming was first noticed by amateur astronomers."
+  ],
+  "x": "Dust clouds lining up with each dimming directly support it. The star's size and who noticed it are irrelevant.",
+  "tier": 1
+ },
+ {
+  "id": "evid-09",
+  "skill": "evid",
+  "pre": "A city council member claims that installing brighter streetlights in Riverside Park last year reduced nighttime crime there, since reported crimes in the park fell by about a third after the lights went up.",
+  "q": "Which finding, if true, would most directly weaken the council member's claim?",
+  "c": [
+   "Crime fell by about the same amount in nearby parks that got no new lights.",
+   "Park visitors said they felt safer after the lights were installed.",
+   "The new streetlights use energy-saving bulbs.",
+   "Riverside Park is the largest park in the city."
+  ],
+  "x": "If unlit parks saw the same drop, the lights likely weren't the cause. Feeling safer would, if anything, support the claim.",
+  "tier": 1
+ },
+ {
+  "id": "evid-10",
+  "skill": "evid",
+  "pre": "Spinosaurus, a giant predatory dinosaur, had long jaws and cone-shaped teeth. Some paleontologists hypothesize that, unlike most large dinosaurs, Spinosaurus spent much of its time hunting underwater.",
+  "q": "Which finding, if true, would most directly support the hypothesis?",
+  "c": [
+   "Its bones were very dense, a trait that helps animals like penguins stay underwater.",
+   "Spinosaurus was longer than Tyrannosaurus rex.",
+   "Spinosaurus fossils have been found in several countries.",
+   "Spinosaurus had a tall sail-like structure on its back."
+  ],
+  "x": "Dense bones are tied to diving animals, which directly supports underwater hunting. Size and sail say nothing about water.",
+  "tier": 1
+ },
+ {
+  "id": "evid-11",
+  "skill": "evid",
+  "pre": "A writer claims that many useful inventions came about by accident: someone noticed an unexpected result while working on something else and recognized that it could be put to use.",
+  "q": "Which example best illustrates the writer's claim?",
+  "c": [
+   "An engineer noticed a candy bar melting near radar equipment, which led to the microwave oven.",
+   "Engineers spent years building the first jet engine according to detailed plans.",
+   "The telephone received its first patent in 1876.",
+   "Inventors often file patents to protect their ideas."
+  ],
+  "x": "The melted candy bar was an unexpected result put to use. The jet engine example shows planned work, the opposite.",
+  "tier": 1
+ },
+ {
+  "id": "evid-12",
+  "skill": "evid",
+  "pre": "A linguist hypothesizes that young children learn new words faster when the words come up during shared play than when the words are taught through direct instruction, such as drills with picture cards.",
+  "q": "Which finding, if true, would most directly support the hypothesis?",
+  "c": [
+   "Toddlers recalled more new words learned in a game than words learned from flashcards.",
+   "Toddlers knew more words at age three than at age two.",
+   "Parents preferred flashcards because they took less time.",
+   "Some toddlers learn words faster than others."
+  ],
+  "x": "It directly compares play with instruction and favors play. Age and parent preference don't compare the methods.",
+  "tier": 1
+ },
+ {
+  "id": "evid-13",
+  "skill": "evid",
+  "pre": "Much of the coral on one reef has turned white, a sign of stress called bleaching. A marine biologist claims that this bleaching is caused mainly by water that has grown warmer than usual.",
+  "q": "Which finding, if true, would most directly weaken the biologist's claim?",
+  "c": [
+   "Coral bleached just as much in a section where the water stayed its normal temperature.",
+   "Water temperatures at the reef rose last summer.",
+   "Bleached coral can recover if conditions improve.",
+   "Many kinds of fish live near the reef."
+  ],
+  "x": "Equal bleaching without warming means heat isn't the main cause. Rising temperatures would support the claim.",
+  "tier": 1
+ },
+ {
+  "id": "evid-14",
+  "skill": "evid",
+  "pre": "An economist hypothesizes that restaurant customers leave larger tips when the server writes a short, handwritten 'thank you' on the bill. She suggests the note makes the service feel more personal.",
+  "q": "Which finding, if true, would most directly support the economist's hypothesis?",
+  "c": [
+   "Tips were higher on bills with a handwritten thanks than on identical bills without one.",
+   "Customers tipped more at dinner than at lunch.",
+   "Restaurants with higher prices received larger tips overall.",
+   "Most servers said they disliked writing on bills."
+  ],
+  "x": "It compares identical bills with and without the note, and tips rose. Meal time and prices don't involve notes.",
+  "tier": 1
+ },
+ {
+  "id": "evid-15",
+  "skill": "evid",
+  "pre": "A music researcher claims that the 'chills' many listeners feel during songs are most often triggered by sudden changes in the music, such as a new voice entering or the volume jumping.",
+  "q": "Which finding, if true, would most directly support the researcher's claim?",
+  "c": [
+   "Listeners' chills clustered at moments when new instruments or loud passages began.",
+   "Listeners felt chills more often during songs they already knew.",
+   "Songs that caused chills were more likely to be slow.",
+   "Most listeners said they get chills at least once a week."
+  ],
+  "x": "Chills timed to entrances and volume jumps fit 'sudden changes.' Familiarity and tempo aren't about sudden changes.",
+  "tier": 1
+ },
+ {
+  "id": "evid-16",
+  "skill": "evid",
+  "pre": "A beetle in Africa's Namib Desert survives with almost no rain. Researchers hypothesize that the beetle gets drinking water from fog: tiny bumps on its back catch fog droplets, which then roll down toward its mouth.",
+  "q": "Which finding, if true, would most directly weaken the hypothesis?",
+  "c": [
+   "Beetles with their back bumps covered got as much water as beetles with bumps exposed.",
+   "The beetles stand facing the wind on foggy mornings.",
+   "Fog is common in the part of the desert where the beetle lives.",
+   "The beetle's back bumps are smaller than a grain of sand."
+  ],
+  "x": "If covering the bumps changes nothing, the bumps aren't how it gets water. Facing foggy wind would support the idea.",
+  "tier": 1
+ },
+ {
+  "id": "evid-17",
+  "skill": "evid",
+  "pre": "For a long time, many people assumed that the builders of ancient Egypt's great pyramids were enslaved. A historian claims instead that the builders were mostly paid laborers who received wages for their work.",
+  "q": "Which finding, if true, would most directly support the historian's claim?",
+  "c": [
+   "Records list bread and beer handed out to work crews as their wages.",
+   "The Great Pyramid contains more than two million stone blocks.",
+   "The pyramids were built as tombs for Egyptian rulers.",
+   "Some stone blocks were carried to the site by boat."
+  ],
+  "x": "Wage records directly show payment. Block counts and the pyramids' purpose say nothing about workers' status.",
+  "tier": 1
+ },
+ {
+  "id": "evid-18",
+  "skill": "evid",
+  "pre": "A literary critic observes that the poet Lina Ortiz often describes city life by comparing it to natural landscapes, so that buildings, streets and traffic take on the features of mountains, valleys and rivers.",
+  "q": "Which quotation from a poem by Ortiz most effectively illustrates the critic's claim?",
+  "c": [
+   "'The towers rise like cliffs above a canyon of moving cars.'",
+   "'I woke at dawn and walked the empty street alone.'",
+   "'My mother's voice still calls me home for supper.'",
+   "'The river where I swam as a boy is gone now.'"
+  ],
+  "x": "Towers as cliffs and traffic as a canyon compare city to nature. The river line mentions nature but not the city.",
+  "tier": 1
+ },
+ {
+  "id": "evid-19",
+  "skill": "evid",
+  "pre": "Many teenagers get too little sleep on school nights and then sleep late on weekends. Some researchers claim that sleeping in on weekends allows teens to fully make up for the sleep they lost during the week.",
+  "q": "Which finding, if true, would most directly weaken the researchers' claim?",
+  "c": [
+   "Teens who slept in still did worse on Monday attention tests than well-rested teens.",
+   "Teens slept about two hours longer on weekends than on school nights.",
+   "Most teens said they felt tired on school mornings.",
+   "Teens who slept in said they felt refreshed on Saturday."
+  ],
+  "x": "Lingering deficits after sleeping in show the loss wasn't fully made up. Feeling refreshed would support the claim.",
+  "tier": 1
+ },
+ {
+  "id": "evid-20",
+  "skill": "evid",
+  "pre": "Plants cannot run from hungry insects, but they can fight back with bitter defensive chemicals. Some botanists hypothesize that plants can 'hear' insects, increasing these chemicals when they sense the vibrations of leaves being chewed.",
+  "q": "Which finding, if true, would most directly support the hypothesis?",
+  "c": [
+   "Plants exposed to recorded chewing made more defensive chemicals than plants in silence.",
+   "Insects chew more on plants that have fewer defensive chemicals.",
+   "Plants grow toward their main source of light.",
+   "Some insects make sounds to attract mates."
+  ],
+  "x": "The plants reacted to chewing sounds alone, with no insects present. The others don't test sensing vibrations.",
+  "tier": 1
+ },
+ {
+  "id": "evid-21",
+  "skill": "evid",
+  "pre": "An art historian claims that many modern artists have taken ordinary, everyday objects and presented them as art, asking viewers to see familiar things in a new way.",
+  "q": "Which example best illustrates the art historian's claim?",
+  "c": [
+   "Marcel Duchamp mounted an ordinary bicycle wheel on a stool and displayed it as art.",
+   "Leonardo da Vinci filled notebooks with sketches of machines.",
+   "Many museums charge extra for special exhibits.",
+   "Vincent van Gogh painted dozens of self-portraits."
+  ],
+  "x": "A plain bicycle wheel shown as art fits the claim exactly. Sketches and portraits are made art, not everyday objects.",
+  "tier": 1
+ },
+ {
+  "id": "evid-22",
+  "skill": "evid",
+  "pre": "A track coach switched the team to a new high-protein diet at the start of the season. By the end of the season, most players had faster sprint times, and the coach claims that the new diet is the reason.",
+  "q": "Which finding, if true, would most directly weaken the coach's claim?",
+  "c": [
+   "Players who skipped the new diet improved their sprint times just as much.",
+   "Players said they enjoyed the new meals.",
+   "Sprint times improved most in the final month of the season.",
+   "The team won more races this season than last season."
+  ],
+  "x": "Equal gains without the diet mean the diet likely wasn't the cause. Enjoying meals says nothing about speed.",
+  "tier": 1
+ },
+ {
+  "id": "purpose-01",
+  "skill": "purpose",
+  "pre": "Many people believe that bats are blind. In fact, every bat species can see, and some large fruit bats have excellent night vision. Bats that hunt insects rely mostly on echolocation, but they still use their eyes, especially when flying long distances.",
+  "q": "Which choice best describes the main purpose of the text?",
+  "c": [
+   "To correct a common misconception about bats' eyesight",
+   "To explain in detail how echolocation works",
+   "To argue that fruit bats are better hunters than other bats",
+   "To describe what fruit bats eat"
+  ],
+  "x": "It opens with a false belief and then corrects it. Echolocation is mentioned but never explained.",
+  "tier": 1
+ },
+ {
+  "id": "purpose-02",
+  "skill": "purpose",
+  "pre": "The kitchen was silent except for the ticking clock. Nora set two plates on the table, then, after a moment, put one back in the cupboard. She ate slowly, glancing now and then at the empty chair across from her.",
+  "q": "Which choice best describes the main purpose of the text?",
+  "c": [
+   "To convey Nora's loneliness through small actions",
+   "To describe Nora's daily cooking routine",
+   "To explain why the chair across from Nora is empty",
+   "To show Nora getting ready for a dinner guest"
+  ],
+  "x": "The second plate put away and the glances at the empty chair suggest loneliness. The text never explains why it's empty.",
+  "tier": 2
+ },
+ {
+  "id": "purpose-03",
+  "skill": "purpose",
+  "pre": "Pinball was banned in New York City from 1942 to 1976, partly because officials saw it as a game of chance, like gambling. In 1976, a player named Roger Sharpe changed the city council's mind: he announced exactly where his next shot would go and then made it.",
+  "q": "Which choice best describes the main purpose of the text?",
+  "c": [
+   "To recount how pinball's legal status in New York City changed",
+   "To argue that pinball is really a form of gambling",
+   "To explain how pinball machines are built",
+   "To compare pinball with modern video games"
+  ],
+  "x": "It tells the story of the ban and how it ended. Choice 2 repeats the view Sharpe disproved.",
+  "tier": 2
+ },
+ {
+  "id": "purpose-04",
+  "skill": "purpose",
+  "pre": "For decades, scientists believed that adult human brains could not grow new neurons. Studies in the 1990s challenged this idea, finding new neurons forming in the hippocampus, a region tied to memory. Researchers still debate how much this happens in adults.",
+  "q": "Which choice best describes the overall structure of the text?",
+  "c": [
+   "It presents an old belief, describes evidence against it, and notes an open debate.",
+   "It states a theory and then lists evidence that confirms it.",
+   "It compares two brain regions and their functions.",
+   "It describes a debate and then declares which side is right."
+  ],
+  "x": "Old belief, then challenging studies, then 'still debate.' The text never settles the debate, so choice 4 is wrong.",
+  "tier": 1
+ },
+ {
+  "id": "purpose-05",
+  "skill": "purpose",
+  "pre": "The axolotl, a salamander from Mexico, can regrow lost legs, parts of its heart and even parts of its brain. Scientists study its genes in hopes of better understanding how regrowth works. In the wild, however, axolotls are critically endangered, surviving mainly in a few canals near Mexico City.",
+  "q": "What is the function of the last sentence in the text?",
+  "c": [
+   "It raises a concern about the species' survival in the wild.",
+   "It explains how axolotls regrow body parts.",
+   "It gives evidence that research has harmed axolotls.",
+   "It contrasts axolotls with other salamanders."
+  ],
+  "x": "'Critically endangered' shifts to the animal's survival. It never blames research, so choice 3 is unsupported.",
+  "tier": 2
+ },
+ {
+  "id": "purpose-06",
+  "skill": "purpose",
+  "pre": "Some economists argue that a four-day workweek would lower productivity. But in a trial involving dozens of companies, most firms reported that their output held steady, and many chose to keep the shorter week after the trial ended.",
+  "q": "Which choice best describes the main purpose of the text?",
+  "c": [
+   "To present evidence that challenges one view of the four-day workweek",
+   "To prove that every company should adopt a four-day workweek",
+   "To explain why economists oppose shorter workweeks",
+   "To describe how the companies in the trial were chosen"
+  ],
+  "x": "The trial results push back on the 'lower productivity' view. 'Every company should' is too extreme.",
+  "tier": 1
+ },
+ {
+  "id": "purpose-07",
+  "skill": "purpose",
+  "pre": "To start a sourdough culture, a baker first mixes flour and water and leaves it out so wild yeast and bacteria can settle in. Over several days, the mixture is 'fed' more flour. Once it bubbles reliably, a portion is added to bread dough, making the loaf rise and giving it a tangy flavor.",
+  "q": "Which choice best describes the overall structure of the text?",
+  "c": [
+   "It describes the steps of a process in order.",
+   "It compares two different methods of making bread.",
+   "It presents a problem and then offers a solution.",
+   "It summarizes a disagreement among bakers."
+  ],
+  "x": "First mix, then feed, then add to dough: a step-by-step process. Only one method is described.",
+  "tier": 2
+ },
+ {
+  "id": "purpose-08",
+  "skill": "purpose",
+  "pre": "Vikings are usually pictured as raiders. Yet archaeologists have found Viking-era goods from as far away as Baghdad, including silver coins and silk, in graves in Scandinavia. These finds suggest that many Vikings were also long-distance traders.",
+  "q": "Which choice best describes the main purpose of the text?",
+  "c": [
+   "To show that Vikings were traders as well as raiders",
+   "To argue that Vikings never actually carried out raids",
+   "To describe Viking burial customs",
+   "To explain how Vikings built their ships"
+  ],
+  "x": "'Also long-distance traders' adds to the raider image. It doesn't deny raids, so choice 2 is too extreme.",
+  "tier": 1
+ },
+ {
+  "id": "purpose-09",
+  "skill": "purpose",
+  "pre": "The 'Mpemba effect' is the claim that hot water can sometimes freeze faster than cold water. Many people have reported seeing it, and some experiments have seemed to show it. However, carefully controlled studies have often failed to reproduce the effect.",
+  "q": "What is the function of the last sentence in the text?",
+  "c": [
+   "It casts doubt on the claim introduced earlier.",
+   "It offers a new explanation for the effect.",
+   "It confirms the experiments mentioned earlier.",
+   "It names the person who first noticed the effect."
+  ],
+  "x": "'However... failed to reproduce' undercuts the claim. It doesn't explain or confirm anything.",
+  "tier": 1
+ },
+ {
+  "id": "purpose-10",
+  "skill": "purpose",
+  "pre": "Grandpa's workshop smelled of sawdust and machine oil. Rows of chisels hung on the wall in order of size, each one outlined in pencil so it could be returned to its exact spot. In forty years, not a single tool had ever gone missing.",
+  "q": "Which choice best describes the main purpose of the text?",
+  "c": [
+   "To suggest Grandpa's careful, orderly nature through his workshop",
+   "To give instructions for organizing a workshop",
+   "To show Grandpa teaching the narrator woodworking",
+   "To describe the search for a missing tool"
+  ],
+  "x": "Outlined tools in exact order reveal his character. No tool is missing, and no teaching is shown.",
+  "tier": 2
+ },
+ {
+  "id": "purpose-11",
+  "skill": "purpose",
+  "pre": "Some veterinarians argue that cats should be kept indoors, where they are safe from cars and predators. Others point out that indoor cats often gain weight and get bored. A recent review suggests a middle path: supervised outdoor time or enclosed outdoor spaces called 'catios.'",
+  "q": "Which choice best describes the overall structure of the text?",
+  "c": [
+   "It presents two views and then a possible compromise.",
+   "It describes a problem and rejects every solution.",
+   "It traces the history of keeping cats as pets.",
+   "It argues that cats should never be allowed outside."
+  ],
+  "x": "Indoor view, its downside, then a 'middle path.' Catios are outdoor time, so choice 4 is wrong.",
+  "tier": 2
+ },
+ {
+  "id": "purpose-12",
+  "skill": "purpose",
+  "pre": "London taxi drivers must pass 'The Knowledge,' a test that requires memorizing about 25,000 streets. Brain scans found that trainees who passed had a larger hippocampus, a region involved in spatial memory, than they had before they began training.",
+  "q": "Which choice best describes the main purpose of the text?",
+  "c": [
+   "To describe evidence that intense training can change the brain",
+   "To argue that mapping apps weaken drivers' memories",
+   "To explain how London's streets were planned",
+   "To compare taxi drivers with other kinds of drivers"
+  ],
+  "x": "Before-and-after scans show training enlarged a brain region. Apps and other drivers are never mentioned.",
+  "tier": 1
+ },
+ {
+  "id": "purpose-13",
+  "skill": "purpose",
+  "pre": "The platypus lays eggs like a reptile, yet it feeds its young milk like other mammals. It also finds prey by sensing the tiny electric fields their muscles produce. When British scientists first examined a platypus specimen in 1799, some suspected it was a fake stitched together from different animals.",
+  "q": "What is the function of the last sentence in the text?",
+  "c": [
+   "It shows how strange the animal seemed to early scientists.",
+   "It proves that the platypus is closely related to ducks.",
+   "It explains how the platypus detects its prey.",
+   "It suggests that the specimen really was a fake."
+  ],
+  "x": "Suspecting a hoax shows how odd the animal seemed. The text says some 'suspected' it, not that it was fake.",
+  "tier": 2
+ },
+ {
+  "id": "purpose-14",
+  "skill": "purpose",
+  "pre": "The Great Pacific Garbage Patch is often imagined as a floating island of trash. In reality, most of it consists of tiny bits of plastic spread through the water, too small and scattered to walk on or even to see easily from a passing ship.",
+  "q": "Which choice best describes the main purpose of the text?",
+  "c": [
+   "To correct a misleading image of the garbage patch",
+   "To argue that the garbage patch is not a real problem",
+   "To explain how plastic breaks into tiny pieces",
+   "To describe efforts to clean up the garbage patch"
+  ],
+  "x": "It replaces the 'island' image with what the patch is really like. It never says the patch isn't a problem.",
+  "tier": 2
+ },
+ {
+  "id": "purpose-15",
+  "skill": "purpose",
+  "pre": "Why does cutting onions make people cry? When an onion is sliced, its damaged cells release substances that combine to form an irritating gas. When the gas reaches the eyes, the tear glands respond by producing tears to wash it away.",
+  "q": "Which choice best describes the overall structure of the text?",
+  "c": [
+   "It asks a question and then explains the answer step by step.",
+   "It describes an experiment and its surprising result.",
+   "It compares two different kinds of onions.",
+   "It presents a popular belief and then disproves it."
+  ],
+  "x": "Opens with a question, then explains cut cells, gas and tears in order. No belief is disproved.",
+  "tier": 2
+ },
+ {
+  "id": "purpose-16",
+  "skill": "purpose",
+  "pre": "In 1858, Abraham Lincoln and Stephen Douglas held seven debates across Illinois while competing for a U.S. Senate seat. Douglas kept the seat, but newspapers printed the debates nationwide, and they made Lincoln famous enough to win the presidency two years later.",
+  "q": "Which choice best describes the main purpose of the text?",
+  "c": [
+   "To show how a lost race still advanced Lincoln's career",
+   "To argue that Douglas was a better debater than Lincoln",
+   "To explain how senators were chosen in the 1850s",
+   "To describe Lincoln's policies as president"
+  ],
+  "x": "Lincoln lost, yet the debates made him famous. Who debated better is never judged.",
+  "tier": 2
+ },
+ {
+  "id": "purpose-17",
+  "skill": "purpose",
+  "pre": "Speed-reading courses promise that students can read 1,000 words per minute while fully understanding what they read. Some students do learn to move their eyes across the page faster. But studies show that as reading speed rises far above normal, comprehension drops sharply.",
+  "q": "What is the function of the last sentence in the text?",
+  "c": [
+   "It reveals a drawback that undercuts the courses' promise.",
+   "It explains how students learn to move their eyes faster.",
+   "It supports the courses' claim of full understanding.",
+   "It gives the average reading speed of most adults."
+  ],
+  "x": "Falling comprehension contradicts the 'full understanding' promise. Choice 3 reverses it.",
+  "tier": 2
+ },
+ {
+  "id": "purpose-18",
+  "skill": "purpose",
+  "pre": "In jazz, musicians often 'trade fours': one player improvises for four measures, then passes the spotlight to the next. This practice turns a performance into a kind of conversation, with each player answering and building on the ideas of the one before.",
+  "q": "Which choice best describes the main purpose of the text?",
+  "c": [
+   "To explain a jazz practice and how it shapes performances",
+   "To argue that jazz is harder to play than classical music",
+   "To recount the history of a famous jazz band",
+   "To describe how jazz musicians write down their solos"
+  ],
+  "x": "It defines trading fours and says it makes playing a conversation. No other genre or band appears.",
+  "tier": 2
+ },
+ {
+  "id": "cross-01",
+  "skill": "cross",
+  "pre": "Text 1: Many diet guides claim that eating late at night leads to weight gain, because the body supposedly burns fewer calories while asleep.\nText 2: In controlled studies where people ate the same total number of calories each day, the timing of meals made little difference to their weight. People who eat late and gain weight, researchers found, often simply eat more overall.",
+  "q": "How would the researchers in Text 2 most likely respond to the claim in Text 1?",
+  "c": [
+   "They would say total calories, not meal timing, better explain the weight gain.",
+   "They would agree that eating late causes weight gain.",
+   "They would argue that eating late actually causes weight loss.",
+   "They would say late-night eating has never been studied."
+  ],
+  "x": "Text 2 finds timing matters little; total calories matter. It doesn't claim late eating causes weight loss.",
+  "long": true,
+  "tier": 3
+ },
+ {
+  "id": "cross-02",
+  "skill": "cross",
+  "pre": "Text 1: Thomas Edison is widely credited as the inventor of the light bulb.\nText 2: Edison's 1879 bulb built on decades of work by earlier inventors, including Joseph Swan, who showed a working bulb in England before Edison did. Edison's real achievement was making bulbs practical and long-lasting enough for everyday use.",
+  "q": "How would the author of Text 2 most likely view the credit described in Text 1?",
+  "c": [
+   "As overstated, since Edison improved on others' earlier bulbs",
+   "As accurate, since Edison created the very first bulb",
+   "As unfair to Edison, who deserves even more credit",
+   "As pointless, since early bulbs were never practical"
+  ],
+  "x": "Text 2 says others came first and Edison made bulbs practical. That makes sole credit overstated, not accurate.",
+  "tier": 3
+ },
+ {
+  "id": "cross-03",
+  "skill": "cross",
+  "pre": "Text 1: Video games are often blamed for shortening attention spans. Critics argue that constant rewards train players to expect instant excitement.\nText 2: Researchers found that people who play strategy games did better than nonplayers on tasks requiring long, steady focus. The researchers caution, however, that people who already focus well may simply be drawn to such games.",
+  "q": "How would the researchers in Text 2 most likely respond to the critics in Text 1?",
+  "c": [
+   "They would say their data don't show harm, though the cause of the link is unclear.",
+   "They would say strategy games definitely improve players' focus.",
+   "They would agree that games train players to expect instant rewards.",
+   "They would argue that nonplayers focus better than gamers."
+  ],
+  "x": "Players focused better, but the researchers admit the cause is unclear, so 'definitely improve' goes too far.",
+  "tier": 3
+ },
+ {
+  "id": "cross-04",
+  "skill": "cross",
+  "pre": "Text 1: The Moon formed when a Mars-sized object slammed into the early Earth, throwing debris into orbit that later clumped together.\nText 2: Moon rocks are chemically almost identical to Earth's rocks. Some scientists find this puzzling if much of the Moon came from the impacting object, so they propose versions of the collision in which material from the two bodies mixed much more thoroughly.",
+  "q": "How would the scientists in Text 2 most likely respond to Text 1?",
+  "c": [
+   "By accepting a collision but questioning details of how it happened",
+   "By rejecting the idea that any collision took place",
+   "By arguing that the Moon formed far away from Earth",
+   "By claiming that Moon rocks differ sharply from Earth's"
+  ],
+  "x": "They propose 'versions of the collision,' so they accept an impact but revise it. Moon rocks match Earth's.",
+  "long": true,
+  "tier": 3
+ },
+ {
+  "id": "cross-05",
+  "skill": "cross",
+  "pre": "Text 1: Remote work, one manager argues, weakens collaboration, since employees miss the casual conversations that spark new ideas.\nText 2: A study of a large software company found that after employees went remote, they communicated as much or more with their own teams, but much less with people in other departments.",
+  "q": "How would the author of Text 2 most likely respond to Text 1?",
+  "c": [
+   "Remote work may cut some exchanges, mainly across departments, not within teams.",
+   "Remote work has no effect at all on how employees communicate.",
+   "Remote employees mostly stop talking with their own teams.",
+   "Casual conversations rarely spark new ideas."
+  ],
+  "x": "Contact with other departments fell, but team contact held. 'No effect' and 'stop talking to teams' contradict the study.",
+  "tier": 3
+ },
+ {
+  "id": "cross-06",
+  "skill": "cross",
+  "pre": "Text 1: Critics often praise the poet Emily Dickinson for her originality, pointing to her unusual dashes and slant rhymes.\nText 2: Many of Dickinson's poems follow the rhythm of the church hymns she heard as a child. Her originality, one scholar argues, lay in bending a familiar form in surprising ways rather than inventing an entirely new one.",
+  "q": "How would the scholar in Text 2 most likely respond to the critics in Text 1?",
+  "c": [
+   "Agree she was original but say her originality grew from a familiar form",
+   "Argue that Dickinson was not original at all",
+   "Claim that Dickinson copied her dashes from hymn books",
+   "Say that critics overrate her use of slant rhyme"
+  ],
+  "x": "The scholar still calls her original, just rooted in hymns. 'Not original at all' is too extreme.",
+  "tier": 3
+ },
+ {
+  "id": "cross-07",
+  "skill": "cross",
+  "pre": "Text 1: Some economists argue that taxing sugary drinks will lead people to buy fewer of them, since higher prices discourage purchases.\nText 2: After one city added a tax on sugary drinks, sales of those drinks inside the city fell sharply. But sales at stores just outside the city limits rose, partly making up for the drop.",
+  "q": "How would the author of Text 2 most likely respond to Text 1?",
+  "c": [
+   "A tax can cut purchases, but shoppers may partly avoid it by buying elsewhere.",
+   "Taxes have no effect on which drinks people buy.",
+   "Drink taxes increase total sales of sugary drinks.",
+   "Cities should tax only stores outside their limits."
+  ],
+  "x": "In-city sales fell, but outside sales 'partly' offset it. 'No effect' and 'increase total sales' contradict the data.",
+  "tier": 3
+ },
+ {
+  "id": "cross-08",
+  "skill": "cross",
+  "pre": "Text 1: Popular movies often show sharks as mindless eating machines that act on instinct alone.\nText 2: In experiments, young lemon sharks learned to complete a simple task more quickly after watching other sharks perform it first, showing that sharks can learn by observing others.",
+  "q": "How would the author of Text 2 most likely respond to the portrayal in Text 1?",
+  "c": [
+   "Sharks show an ability to learn that goes beyond pure instinct.",
+   "Sharks are more intelligent than most mammals.",
+   "Lemon sharks are less dangerous than other sharks.",
+   "Sharks rely only on instinct when they hunt."
+  ],
+  "x": "Learning by watching contradicts 'instinct alone.' Comparing sharks to mammals goes far beyond the study.",
+  "tier": 3
+ },
+ {
+  "id": "synth-01",
+  "skill": "synth",
+  "pre": "• The emperor penguin is the largest penguin species, standing about 115 cm tall.\n• The little penguin is the smallest, standing about 33 cm tall.\n• Emperor penguins breed in Antarctica.\n• Little penguins live along the coasts of southern Australia and New Zealand.",
+  "q": "The student wants to emphasize the difference in size between the two species. Which choice best does this?",
+  "c": [
+   "The emperor penguin stands about 115 cm tall, but the little penguin is only about 33 cm.",
+   "Emperor penguins breed in Antarctica, while little penguins live near Australia.",
+   "The emperor penguin is the largest of all penguin species.",
+   "Little penguins live along the coasts of Australia and New Zealand."
+  ],
+  "x": "Only choice 1 compares both heights. Choice 2 is a difference too, but of location, not size.",
+  "tier": 1
+ },
+ {
+  "id": "synth-02",
+  "skill": "synth",
+  "pre": "• Hedy Lamarr was a famous Hollywood actress in the 1930s and 1940s.\n• During World War II, she co-invented a 'frequency-hopping' radio system.\n• The system was meant to keep enemies from jamming the signals that guided torpedoes.\n• Ideas from frequency hopping later contributed to Wi-Fi and Bluetooth.",
+  "q": "The student wants to highlight the long-term impact of Lamarr's invention. Which choice best does this?",
+  "c": [
+   "Lamarr's frequency-hopping idea later contributed to Wi-Fi and Bluetooth.",
+   "Lamarr's system aimed to keep enemies from jamming torpedo signals.",
+   "During World War II, Lamarr co-invented a radio system.",
+   "Lamarr was a famous Hollywood actress in the 1930s and 1940s."
+  ],
+  "x": "'Later contributed to Wi-Fi and Bluetooth' is the long-term impact. Choice 2 is its original wartime purpose.",
+  "tier": 2
+ },
+ {
+  "id": "synth-03",
+  "skill": "synth",
+  "pre": "• Mauna Loa, in Hawaii, is a shield volcano with broad, gentle slopes.\n• Its runny lava can flow for long distances.\n• Mount St. Helens, in Washington State, is a stratovolcano with steep sides.\n• Its eruptions are often explosive, as in 1980.",
+  "q": "The student wants to contrast the shapes of the two volcanoes. Which choice best does this?",
+  "c": [
+   "Mauna Loa has broad, gentle slopes, while Mount St. Helens has steep sides.",
+   "Mauna Loa is in Hawaii, while Mount St. Helens is in Washington State.",
+   "Mount St. Helens erupted explosively in 1980.",
+   "Mauna Loa's runny lava can flow for long distances."
+  ],
+  "x": "Slopes vs. steep sides is a contrast of shape. Choice 2 contrasts location, not shape.",
+  "tier": 1
+ },
+ {
+  "id": "synth-04",
+  "skill": "synth",
+  "pre": "• Wangari Maathai was a Kenyan environmental activist.\n• In 1977, she founded the Green Belt Movement.\n• The movement has planted more than 50 million trees.\n• In 2004, she became the first African woman to win the Nobel Peace Prize.",
+  "q": "The student wants to introduce Wangari Maathai to an audience unfamiliar with her. Which choice best does this?",
+  "c": [
+   "Kenyan activist Wangari Maathai founded the Green Belt Movement in 1977.",
+   "The Green Belt Movement has planted more than 50 million trees.",
+   "In 2004, an African woman won the Nobel Peace Prize for the first time.",
+   "The Green Belt Movement was founded in 1977."
+  ],
+  "x": "Choice 1 names Maathai and says who she is. The others never name her, so they can't introduce her.",
+  "tier": 2
+ },
+ {
+  "id": "synth-05",
+  "skill": "synth",
+  "pre": "• Hummingbirds can hover in place, beating their wings up to 80 times per second.\n• Hawkmoths can also hover in place.\n• Hummingbirds are birds, while hawkmoths are insects.\n• Both drink nectar from long, tube-shaped flowers.",
+  "q": "The student wants to emphasize a similarity between hummingbirds and hawkmoths. Which choice best does this?",
+  "c": [
+   "Like hummingbirds, hawkmoths hover and drink nectar from tube-shaped flowers.",
+   "Hummingbirds are birds, but hawkmoths are insects.",
+   "Hummingbirds can beat their wings up to 80 times per second.",
+   "Hawkmoths are insects that can hover in place."
+  ],
+  "x": "Choice 1 names traits both share. Choice 2 is a difference; the others describe only one animal.",
+  "tier": 2
+ },
+ {
+  "id": "synth-06",
+  "skill": "synth",
+  "pre": "• The Dust Bowl struck the U.S. Great Plains in the 1930s.\n• Farmers had plowed up deep-rooted native grasses to plant wheat.\n• Without the grasses' roots, the topsoil was loose.\n• When a severe drought hit, winds blew the dry soil away in huge storms.",
+  "q": "The student wants to explain a cause of the Dust Bowl. Which choice best does this?",
+  "c": [
+   "Plowing removed grasses whose roots held the soil, so drought winds blew it away.",
+   "The Dust Bowl struck the U.S. Great Plains in the 1930s.",
+   "Farmers on the Great Plains planted wheat.",
+   "Huge dust storms swept across the Great Plains."
+  ],
+  "x": "Choice 1 links plowing, loose soil and wind: a cause. The others give time, place or effects without a cause.",
+  "tier": 1
+ },
+ {
+  "id": "synth-07",
+  "skill": "synth",
+  "pre": "• Researchers wanted to know whether honeybees understand the concept of zero.\n• They first trained bees to choose the card showing fewer dots.\n• The bees then chose a blank card over cards with dots.\n• The team concluded that bees can treat 'nothing' as a quantity less than one.",
+  "q": "The student wants to present the aim of the research study. Which choice best does this?",
+  "c": [
+   "Researchers set out to learn whether honeybees understand the concept of zero.",
+   "Researchers trained bees to choose the card showing fewer dots.",
+   "The bees chose a blank card over cards with dots.",
+   "Researchers concluded that bees can treat 'nothing' as less than one."
+  ],
+  "x": "The aim is what they 'wanted to know.' The others give the method, the result and the conclusion.",
+  "tier": 2
+ },
+ {
+  "id": "synth-08",
+  "skill": "synth",
+  "pre": "• The Antikythera mechanism was found in a shipwreck off a Greek island in 1901.\n• It was built in roughly the 2nd or 1st century BCE.\n• Its bronze gears could predict eclipses and the positions of planets.\n• No known device of similar complexity appears for about a thousand years after it.",
+  "q": "The student wants to emphasize how advanced the device was for its time. Which choice best does this?",
+  "c": [
+   "Built over 2,000 years ago, it had no known equal in complexity for about a millennium.",
+   "The device was found in a shipwreck off a Greek island in 1901.",
+   "The device was built in roughly the 2nd or 1st century BCE.",
+   "Divers discovered the device in a shipwreck."
+  ],
+  "x": "Choice 1 says it was unmatched for a thousand years. The others give dates or the discovery without comparing.",
+  "tier": 2
+ },
+ {
+  "id": "synth-09",
+  "skill": "synth",
+  "pre": "• Sea turtles return to the beaches where they hatched to lay their eggs.\n• Salmon swim back to the streams where they hatched to spawn.\n• Many albatrosses return to the island where they hatched to breed.\n• Scientists think some of these animals use Earth's magnetic field to find their way.",
+  "q": "The student wants to make a generalization about the animals in the notes. Which choice best does this?",
+  "c": [
+   "Several kinds of animals return to their birthplaces to reproduce.",
+   "Salmon swim back to the streams where they hatched.",
+   "Sea turtles lay their eggs on beaches.",
+   "Albatrosses breed on islands."
+  ],
+  "x": "Choice 1 covers all three animals. Each other choice describes just one animal.",
+  "tier": 1
+ },
+ {
+  "id": "synth-10",
+  "skill": "synth",
+  "pre": "• The Statue of Liberty was a gift from France to the United States.\n• Work on the statue's pieces began in France in 1875.\n• In 1885, it was shipped to New York in 350 pieces.\n• The statue was dedicated in 1886.",
+  "q": "The student wants to describe how the statue got to the United States. Which choice best does this?",
+  "c": [
+   "In 1885, the statue was shipped from France to New York in 350 pieces.",
+   "The Statue of Liberty was a gift from France to the United States.",
+   "Work on the statue's pieces began in France in 1875.",
+   "The Statue of Liberty was dedicated in 1886."
+  ],
+  "x": "Only choice 1 says how it traveled: shipped in pieces. 'A gift' says why it came, not how.",
+  "tier": 2
+ },
+ {
+  "id": "synth-11",
+  "skill": "synth",
+  "pre": "• Giant pandas can weigh up to about 115 kilograms.\n• Red pandas weigh about 3 to 6 kilograms.\n• Giant pandas are related to bears; red pandas are not.\n• Both species eat mostly bamboo.",
+  "q": "The student wants to emphasize a similarity between the two species. Which choice best does this?",
+  "c": [
+   "Giant pandas and red pandas both eat mostly bamboo.",
+   "Giant pandas weigh far more than red pandas do.",
+   "Giant pandas are related to bears, but red pandas are not.",
+   "Red pandas weigh only about 3 to 6 kilograms."
+  ],
+  "x": "Eating bamboo is shared. Choices 2 and 3 are differences; choice 4 describes one species.",
+  "tier": 2
+ },
+ {
+  "id": "synth-12",
+  "skill": "synth",
+  "pre": "• In 1799, French soldiers found the Rosetta Stone in Egypt.\n• It carries the same decree in three scripts: hieroglyphs, Demotic and ancient Greek.\n• Scholars could already read ancient Greek.\n• Using the Greek as a guide, Jean-Francois Champollion deciphered hieroglyphs in 1822.",
+  "q": "The student wants to explain why the Rosetta Stone was useful to scholars. Which choice best does this?",
+  "c": [
+   "Its Greek text, which scholars could read, helped them decode the hieroglyphs.",
+   "French soldiers found the Rosetta Stone in Egypt in 1799.",
+   "Champollion deciphered hieroglyphs in 1822.",
+   "The stone was found by soldiers rather than by scholars."
+  ],
+  "x": "Choice 1 explains the usefulness: readable Greek unlocked hieroglyphs. The others give facts without the reason.",
+  "tier": 1
+ },
+ {
+  "id": "synth-13",
+  "skill": "synth",
+  "pre": "• Researchers surveyed diners and measured noise levels at 50 restaurants.\n• Most diners said they preferred quiet restaurants.\n• Yet the loudest restaurants were also the most crowded.\n• Noise was measured on weekend evenings.",
+  "q": "The student wants to present a finding that seems contradictory. Which choice best does this?",
+  "c": [
+   "Diners said they liked quiet restaurants, yet the loudest ones were the most crowded.",
+   "Researchers measured noise levels at 50 restaurants.",
+   "Noise levels were measured on weekend evenings.",
+   "Most diners said they preferred quiet restaurants."
+  ],
+  "x": "Choice 1 pairs the stated preference with the opposite behavior. Choice 4 gives only half of the contradiction.",
+  "tier": 2
+ },
+ {
+  "id": "synth-14",
+  "skill": "synth",
+  "pre": "• Lucy is a fossil skeleton of an early human relative, Australopithecus afarensis.\n• Lucy lived about 3.2 million years ago.\n• The skeleton was discovered in 1974.\n• It was found in the Afar region of Ethiopia.",
+  "q": "The student wants to indicate when and where Lucy was found. Which choice best does this?",
+  "c": [
+   "Lucy was discovered in 1974 in the Afar region of Ethiopia.",
+   "Lucy lived in Ethiopia about 3.2 million years ago.",
+   "Lucy is a skeleton of Australopithecus afarensis.",
+   "Lucy's skeleton was discovered in 1974."
+  ],
+  "x": "Choice 1 gives both the year and place found. Choice 2 says when Lucy lived, not when she was found.",
+  "tier": 2
+ },
+ {
+  "id": "quant-01",
+  "skill": "quant",
+  "pre": "Penguins are skilled divers, but some species dive far deeper than others. A student compared the deepest recorded dives of three species and noted that the emperor penguin's maximum dive depth is ___",
+  "q": "Which choice most effectively uses data from the table to complete the statement?",
+  "c": [
+   "more than twice that of the gentoo penguin.",
+   "less than that of the king penguin.",
+   "about equal to that of the king penguin.",
+   "more than three times that of the gentoo penguin."
+  ],
+  "x": "565 is more than 2 x 210 = 420 but less than 3 x 210 = 630. It's well above the king's 343.",
+  "table": {
+   "head": [
+    "Species",
+    "Max dive depth (m)"
+   ],
+   "rows": [
+    [
+     "Emperor penguin",
+     "565"
+    ],
+    [
+     "King penguin",
+     "343"
+    ],
+    [
+     "Gentoo penguin",
+     "210"
+    ]
+   ]
+  },
+  "tier": 2
+ },
+ {
+  "id": "quant-02",
+  "skill": "quant",
+  "pre": "A researcher studying four cities claims that in these cities, a higher share of residents using public transit goes along with a longer average commute.",
+  "q": "Which choice best describes data from the table that support the researcher's claim?",
+  "c": [
+   "City A has the highest transit use and longest commute; City B has the lowest of both.",
+   "City C has both a longer commute and higher transit use than City A.",
+   "City D has the lowest transit use and the shortest commute of the four cities.",
+   "City B has a longer commute than City D but lower transit use."
+  ],
+  "x": "A: 31% and 34 min (highest); B: 5% and 22 min (lowest). The other choices misread the table.",
+  "table": {
+   "head": [
+    "City",
+    "Avg. commute (min)",
+    "Transit use (%)"
+   ],
+   "rows": [
+    [
+     "A",
+     "34",
+     "31"
+    ],
+    [
+     "B",
+     "22",
+     "5"
+    ],
+    [
+     "C",
+     "29",
+     "18"
+    ],
+    [
+     "D",
+     "25",
+     "9"
+    ]
+   ]
+  },
+  "tier": 2
+ },
+ {
+  "id": "quant-03",
+  "skill": "quant",
+  "pre": "A gardener wants a tomato variety that is ready to harvest in under 70 days and also yields more than 3 kilograms of fruit per plant. Based on the table, the variety that meets both of her requirements is ___",
+  "q": "Which choice most effectively uses data from the table to complete the statement?",
+  "c": [
+   "Early Girl.",
+   "Cherry.",
+   "Roma.",
+   "Brandywine."
+  ],
+  "x": "Early Girl: 50 days, 4.1 kg. Cherry is fast but yields only 2.8 kg; Roma and Brandywine take 70+ days.",
+  "table": {
+   "head": [
+    "Variety",
+    "Days to harvest",
+    "Yield (kg/plant)"
+   ],
+   "rows": [
+    [
+     "Early Girl",
+     "50",
+     "4.1"
+    ],
+    [
+     "Brandywine",
+     "85",
+     "5.3"
+    ],
+    [
+     "Roma",
+     "75",
+     "3.6"
+    ],
+    [
+     "Cherry",
+     "65",
+     "2.8"
+    ]
+   ]
+  },
+  "tier": 2
+ },
+ {
+  "id": "quant-04",
+  "skill": "quant",
+  "pre": "Traffic counters on a city bridge tallied bicycles and cars on the same weekday in three different years. A transportation planner claims that over this period, biking across the bridge increased while driving across it decreased.",
+  "q": "Which choice best uses data from the table to support the planner's claim?",
+  "c": [
+   "Bicycles rose from 1,200 to 3,400 while cars fell from 9,800 to 8,100.",
+   "Cars outnumbered bicycles on the bridge in every year shown.",
+   "The number of bicycles doubled from 2021 to 2023.",
+   "Cars rose from 8,100 to 9,800 over the period."
+  ],
+  "x": "Bikes up and cars down matches the claim. Choice 2 is true but doesn't show change; 2,100 to 3,400 isn't double.",
+  "table": {
+   "head": [
+    "Year",
+    "Bicycles",
+    "Cars"
+   ],
+   "rows": [
+    [
+     "2019",
+     "1,200",
+     "9,800"
+    ],
+    [
+     "2021",
+     "2,100",
+     "8,900"
+    ],
+    [
+     "2023",
+     "3,400",
+     "8,100"
+    ]
+   ]
+  },
+  "tier": 2
+ },
+ {
+  "id": "quant-05",
+  "skill": "quant",
+  "pre": "A planet's rotation period is how long it takes to spin once on its axis; its orbital period is how long it takes to circle the Sun. Venus is unusual: it takes longer to spin once than to complete a full orbit.",
+  "q": "Which choice best uses data from the table to support the claim about Venus?",
+  "c": [
+   "Venus rotates once in 243 Earth days but orbits the Sun in 225.",
+   "Mercury rotates once in 58.6 Earth days and orbits the Sun in 88.",
+   "Earth takes 365 days to orbit the Sun, longer than Venus does.",
+   "Venus orbits the Sun in 225 days, faster than Earth's 365."
+  ],
+  "x": "243 (spin) is longer than 225 (orbit). The other choices are true but don't compare Venus's spin with its orbit.",
+  "table": {
+   "head": [
+    "Planet",
+    "Rotation period (Earth days)",
+    "Orbital period (Earth days)"
+   ],
+   "rows": [
+    [
+     "Mercury",
+     "58.6",
+     "88"
+    ],
+    [
+     "Venus",
+     "243",
+     "225"
+    ],
+    [
+     "Earth",
+     "1",
+     "365"
+    ]
+   ]
+  },
+  "tier": 2
+ },
+ {
+  "id": "quant-06",
+  "skill": "quant",
+  "pre": "In a study, students were assigned to sleep 5, 7 or 9 hours before taking a quiz. The researchers concluded that more sleep was linked to higher scores, but that the benefit of each additional two hours of sleep grew smaller.",
+  "q": "Which choice best uses data from the table to support the researchers' conclusion?",
+  "c": [
+   "Scores rose 11 points from 5 to 7 hours but only 5 points from 7 to 9 hours.",
+   "Students who slept 9 hours scored an average of 84.",
+   "Scores rose by the same amount with each added two hours.",
+   "Students who slept 5 hours had the highest average score."
+  ],
+  "x": "68 to 79 is +11; 79 to 84 is +5, a smaller gain. Choice 2 is true but doesn't show a shrinking benefit.",
+  "table": {
+   "head": [
+    "Hours of sleep",
+    "Avg. quiz score"
+   ],
+   "rows": [
+    [
+     "5",
+     "68"
+    ],
+    [
+     "7",
+     "79"
+    ],
+    [
+     "9",
+     "84"
+    ]
+   ]
+  },
+  "tier": 2
+ },
+ {
+  "id": "quant-07",
+  "skill": "quant",
+  "pre": "A typical cup of drip coffee contains more total caffeine than a shot of espresso. Espresso, however, is far more concentrated, packing more caffeine into each milliliter: ___",
+  "q": "Which choice most effectively uses data from the table to complete the statement?",
+  "c": [
+   "espresso has 63 mg in 30 ml, versus 95 mg in 240 ml for drip coffee.",
+   "cold brew has 155 mg, the most of the three drinks.",
+   "espresso has 63 mg, while drip coffee has 95 mg.",
+   "drip coffee has 95 mg, while cold brew has 155 mg."
+  ],
+  "x": "Only choice 1 gives caffeine AND volume for both, showing espresso's higher concentration. Choice 3 omits volume.",
+  "table": {
+   "head": [
+    "Drink",
+    "Caffeine (mg)",
+    "Volume (ml)"
+   ],
+   "rows": [
+    [
+     "Espresso",
+     "63",
+     "30"
+    ],
+    [
+     "Drip coffee",
+     "95",
+     "240"
+    ],
+    [
+     "Cold brew",
+     "155",
+     "350"
+    ]
+   ]
+  },
+  "tier": 2
+ },
+ {
+  "id": "quant-08",
+  "skill": "quant",
+  "pre": "A soccer analyst compared three teams' shooting over one season. She claims that Team B was the most accurate shooting team, because it scored on the largest share of the shots it took.",
+  "q": "Which choice best uses data from the table to support the analyst's claim?",
+  "c": [
+   "Team B scored 12 goals on 80 shots, a higher rate than Team A or Team C.",
+   "Team C scored more goals than either of the other teams.",
+   "Team A and Team B each scored 12 goals.",
+   "Team C took more shots than Team A did."
+  ],
+  "x": "B scored on 15% of shots; A and C scored on 10%. Choice 3 is true but ignores shots taken.",
+  "table": {
+   "head": [
+    "Team",
+    "Shots",
+    "Goals"
+   ],
+   "rows": [
+    [
+     "A",
+     "120",
+     "12"
+    ],
+    [
+     "B",
+     "80",
+     "12"
+    ],
+    [
+     "C",
+     "150",
+     "15"
+    ]
+   ]
+  },
+  "tier": 2
+ },
+ {
+  "id": "quant-09",
+  "skill": "quant",
+  "pre": "A school district surveys its teenagers every ten years about their reading habits. According to the surveys, the percentage of teens who said they read for fun every day ___",
+  "q": "Which choice most effectively uses data from the table to complete the statement?",
+  "c": [
+   "fell by 13 percentage points from 2004 to 2024.",
+   "rose steadily from 2004 to 2024.",
+   "fell by half from 2004 to 2014.",
+   "stayed about the same from 2014 to 2024."
+  ],
+  "x": "30% to 17% is a 13-point drop. 30 to 24 isn't half, and 24 to 17 isn't 'about the same.'",
+  "table": {
+   "head": [
+    "Survey year",
+    "Teens reading for fun daily (%)"
+   ],
+   "rows": [
+    [
+     "2004",
+     "30"
+    ],
+    [
+     "2014",
+     "24"
+    ],
+    [
+     "2024",
+     "17"
+    ]
+   ]
+  },
+  "tier": 2
+ },
+ {
+  "id": "quant-10",
+  "skill": "quant",
+  "pre": "A student compiled the total lengths and opening years of three famous suspension bridges. Of the bridges in the table, the oldest is also ___",
+  "q": "Which choice most effectively uses data from the table to complete the statement?",
+  "c": [
+   "the shortest, at 1,834 meters.",
+   "the longest, at 3,911 meters.",
+   "the shortest, at 2,737 meters.",
+   "the Golden Gate Bridge, opened in 1937."
+  ],
+  "x": "The oldest is Brooklyn (1883), the shortest at 1,834 m. 2,737 m belongs to the Golden Gate.",
+  "table": {
+   "head": [
+    "Bridge",
+    "Length (m)",
+    "Year opened"
+   ],
+   "rows": [
+    [
+     "Golden Gate",
+     "2,737",
+     "1937"
+    ],
+    [
+     "Brooklyn",
+     "1,834",
+     "1883"
+    ],
+    [
+     "Akashi Kaikyo",
+     "3,911",
+     "1998"
+    ]
+   ]
+  },
+  "tier": 2
+ }
+]

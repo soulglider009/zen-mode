@@ -1,0 +1,4 @@
+# raw sound and music takes (large); app/audio/ holds the finished files
+audio-src/
+.claude/
+.DS_Store
